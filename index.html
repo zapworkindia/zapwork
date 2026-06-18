@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ZapWork - Connecting Talent & Opportunity</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f8fafc;
+color:#1f2937;
+}
+
+header{
+background:white;
+padding:15px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+box-shadow:0 2px 10px rgba(0,0,0,.08);
+position:sticky;
+top:0;
+}
+
+.logo{
+font-size:32px;
+font-weight:700;
+color:#0057d9;
+}
+
+.logo span{
+color:#ff7a00;
+}
+
+nav a{
+text-decoration:none;
+margin-left:20px;
+color:#333;
+font-weight:500;
+}
+
+.hero{
+padding:80px 8%;
+display:flex;
+flex-wrap:wrap;
+align-items:center;
+justify-content:space-between;
+background:linear-gradient(to right,#eef5ff,#ffffff);
+}
+
+.hero-text{
+max-width:600px;
+}
+
+.hero h1{
+font-size:60px;
+line-height:1.1;
+color:#0057d9;
+}
+
+.hero h1 span{
+color:#ff7a00;
+}
+
+.hero p{
+margin-top:20px;
+font-size:18px;
+line-height:1.8;
+}
+
+.btn{
+display:inline-block;
+margin-top:25px;
+padding:14px 30px;
+background:#0057d9;
+color:white;
+text-decoration:none;
+border-radius:8px;
+font-weight:600;
+margin-right:10px;
+}
+
+.btn-orange{
+background:#ff7a00;
+}
+
+section{
+padding:70px 8%;
+}
+
+.section-title{
+text-align:center;
+font-size:36px;
+margin-bottom:40px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:12px;
+box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.card h3{
+margin-bottom:10px;
+color:#0057d9;
+}
+
+.form-container{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:30px;
+}
+
+form{
+background:white;
+padding:25px;
+border-radius:12px;
+box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+input, textarea{
+width:100%;
+padding:12px;
+margin:10px 0;
+border:1px solid #ddd;
+border-radius:6px;
+}
+
+button{
+background:#0057d9;
+color:white;
+border:none;
+padding:12px 20px;
+border-radius:6px;
+cursor:pointer;
+}
+
+.opportunity{
+background:white;
+padding:20px;
+margin-bottom:15px;
+border-left:5px solid #ff7a00;
+border-radius:8px;
+}
+
+footer{
+background:#0b1d42;
+color:white;
+padding:40px 8%;
+text-align:center;
+}
+
+@media(max-width:768px){
+.hero h1{
+font-size:42px;
+}
+.form-container{
+grid-template-columns:1fr;
+}
+} </style>
+
+</head>
+
+<body>
+
+<header>
+<div class="logo">Zap<span>Work</span></div>
+<nav>
+<a href="#">Home</a>
+<a href="#about">About</a>
+<a href="#students">Students</a>
+<a href="#business">Businesses</a>
+<a href="#opportunities">Opportunities</a>
+</nav>
+</header>
+
+<section class="hero">
+<div class="hero-text">
+<h1>Work. Learn. <span>Earn.</span></h1>
+<p>
+ZapWork connects students with internships, gigs,
+volunteer opportunities, event staffing and part-time work.
+Build experience while earning money.
+</p>
+
+<a class="btn" href="https://chat.whatsapp.com/FyAunYmUMLY9Q5HS0QfNwY" target="_blank">
+Join WhatsApp Group
+</a>
+
+<a class="btn btn-orange" href="#students">
+Register Now
+</a>
+</div>
+</section>
+
+<section id="about">
+<h2 class="section-title">Why ZapWork?</h2>
+
+<div class="cards">
+<div class="card">
+<h3>Paid Gigs</h3>
+<p>Flexible short-term work opportunities for students.</p>
+</div>
+
+<div class="card">
+<h3>Internships</h3>
+<p>Gain real-world experience and build your resume.</p>
+</div>
+
+<div class="card">
+<h3>Volunteer Work</h3>
+<p>Contribute to events and social initiatives.</p>
+</div>
+
+<div class="card">
+<h3>Skill Development</h3>
+<p>Learn practical skills while working on projects.</p>
+</div>
+</div>
+</section>
+
+<section id="opportunities">
+<h2 class="section-title">Latest Opportunities</h2>
+
+<div class="opportunity">
+<h3>Event Volunteer - Kolkata</h3>
+<p>Help manage events and gain experience.</p>
+</div>
+
+<div class="opportunity">
+<h3>Campus Ambassador</h3>
+<p>Represent brands on your campus and earn rewards.</p>
+</div>
+
+<div class="opportunity">
+<h3>Marketing Internship</h3>
+<p>Work with startups and learn digital marketing.</p>
+</div>
+</section>
+
+<section>
+<div class="form-container">
+
+<form id="students">
+<h2>Student Registration</h2>
+
+<input type="text" placeholder="Full Name">
+<input type="text" placeholder="College Name">
+<input type="email" placeholder="Email">
+<input type="tel" placeholder="Phone Number">
+<input type="text" placeholder="Skills">
+<input type="text" placeholder="City">
+
+<button type="submit">Register</button>
+
+</form>
+
+<form id="business">
+<h2>Hire Students</h2>
+
+<input type="text" placeholder="Company Name">
+<input type="text" placeholder="Contact Person">
+<input type="email" placeholder="Business Email">
+<input type="tel" placeholder="Phone Number">
+<textarea rows="5" placeholder="Describe your requirement"></textarea>
+
+<button type="submit">Submit Requirement</button>
+
+</form>
+
+</div>
+</section>
+
+<footer>
+<h3>ZapWork</h3>
+<p>Connecting Talent & Opportunity</p>
+
+<p>Email: zapwork.india@gmail.com</p>
+
+<p>Instagram: @zapwork.india</p>
+
+<p>© 2026 ZapWork. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
